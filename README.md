@@ -52,7 +52,7 @@ Run the script with the following commands:
   ./migration_db_tool.sh restore <env> <timestamp>
   ```
   Example: `./migration_db_tool.sh restore dev 2025-10-21_14-30-00`
-
+git commit -m "Add README.md with detailed documentation and usage instructions"
 - **Restore specific databases from a timestamp**:
   ```
   ./migration_db_tool.sh restore <env> <timestamp> db1 db2 ...
