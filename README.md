@@ -61,7 +61,7 @@ git commit -m "Add README.md with detailed documentation and usage instructions"
 
 `<env>` must be one of: `dev`, `stag`, `prod`.
 
-Backups are stored in: `s3://nxh-pic/rds-mysql-dump/db-<env>-account/db-backups-<timestamp>/`
+Backups are stored in: `s3://backups/rds-mysql-dump/db-<env>-account/db-backups-<timestamp>/`
 
 ## How It Works
 1. Updates kubeconfig for the environment.
